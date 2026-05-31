@@ -1,5 +1,5 @@
 ﻿using System.Linq.Expressions;
-using MonitoringSystem.BLL.Interfaces.Entities;
+using MonitoringSystem.Domain.Interfaces;
 
 namespace MonitoringSystem.BLL.Interfaces.Repositories;
 

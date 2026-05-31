@@ -1,4 +1,4 @@
-using MonitoringSystem.BLL.Interfaces.Entities;
+using MonitoringSystem.Domain.Interfaces;
 
 namespace MonitoringSystem.Domain.Entities;
 

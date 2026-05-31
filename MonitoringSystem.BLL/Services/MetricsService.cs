@@ -153,8 +153,8 @@ public class MetricsService(
             throw new Exception("Дата від має бути раніше, ніж дата до");
 
         var sensitivity = request.Sensitivity ?? 0.3;
-        if (sensitivity is < 0.0 or > 1.0)
-            throw new Exception("Чутливість має бути в діапазоні [0.0, 1.0]");
+        if (sensitivity is < 0.1 or > 0.9)
+            throw new Exception("Чутливість має бути в діапазоні [0.1, 0.9]");
 
         var from = request.From ?? DateTime.UtcNow.AddDays(-1);
         var to = request.To ?? DateTime.UtcNow;

@@ -1,4 +1,4 @@
-﻿namespace MonitoringSystem.BLL.Interfaces.Entities;
+﻿namespace MonitoringSystem.Domain.Interfaces;
 
 public interface IEntity
 {
